@@ -1,7 +1,6 @@
 <h1>Log In Page</h1>
 
-Log In has created with a local repository and validation. It also includes social network login(Facebook).It Validates whether the username and password entered are correct details. It also check whether the user has been registered or not.
-If not,User can login with facebook.
-
+For the first increment we added the login, register and home page which is an interactive web page aimed for kids. In the login page we have username and password fields where we add the log in details to get to the home page. We also have Facebook log in tab where using OAuth 2.0 service and Facebook developer API, the user can log in using his/her Facebook account details and if the credentials are correct they get redirected to home page.
+If our user is a new user, we have a link at the bottom called “sign up” to redirect us to the registration page and there he can add his/her credentials to sign up or complete the registration process. After the registration is done the user gets logged in with his/her provided credentials and gets redirected to home page.
  <h1>Welcome Page</h1>
-It is an interactive Page which welcomes the user after login page with a small animation
+Our home page is an interactive page where we have a canvas element, where when the user hovers the mouse the elements get scattered and basing on the mouse position the elements react. When the mouse is dragged out of the canvas element the elements restore back to their original positions. When user presses the log out button he/she gets redirected to the main startup page.
