@@ -60,15 +60,20 @@ Adobe Flash was used to design a simple constellation game that encourages math 
 
 ## Project Flow Screenshots
 
-![](https://github.com/UdayKiranDora/ASE-FINAL-PROJECT/blob/master/documentation/Screenshot%20(39).png?raw=true)
+Login Page
 ![](https://github.com/UdayKiranDora/ASE-FINAL-PROJECT/blob/master/documentation/Screenshot%20(41).png?raw=true)
+Registration Page
+![](https://github.com/UdayKiranDora/ASE-FINAL-PROJECT/blob/master/documentation/Screenshot%20(39).png?raw=true)
+The Main Menu with interactive tabs
 ![](https://github.com/UdayKiranDora/ASE-FINAL-PROJECT/blob/master/documentation/Screenshot%20(170).png?raw=true)
 ![](https://github.com/UdayKiranDora/ASE-FINAL-PROJECT/blob/master/documentation/Screenshot%20(172).png?raw=true)
 ![](https://github.com/UdayKiranDora/ASE-FINAL-PROJECT/blob/master/documentation/Screenshot%20(173).png?raw=true)
 ![](https://github.com/UdayKiranDora/ASE-FINAL-PROJECT/blob/master/documentation/Screenshot%20(174).png?raw=true)
+The Quizzes Menu Page
 ![](https://github.com/UdayKiranDora/ASE-FINAL-PROJECT/blob/master/documentation/Screenshot%20(175).png?raw=true)
 ![](https://github.com/UdayKiranDora/ASE-FINAL-PROJECT/blob/master/documentation/Screenshot%20(176).png?raw=true)
 ![](https://github.com/UdayKiranDora/ASE-FINAL-PROJECT/blob/master/documentation/Screenshot%20(177).png?raw=true)
+The Quiz Page
 ![](https://github.com/UdayKiranDora/ASE-FINAL-PROJECT/blob/master/documentation/Screenshot%20(178).png?raw=true)
 ![](https://github.com/UdayKiranDora/ASE-FINAL-PROJECT/blob/master/documentation/Screenshot%20(179).png?raw=true)
 ![](https://github.com/UdayKiranDora/ASE-FINAL-PROJECT/blob/master/documentation/Screenshot%20(180).png?raw=true)
