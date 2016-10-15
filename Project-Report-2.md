@@ -45,7 +45,7 @@
 
 ## UserStories
 ![](https://github.com/UdayKiranDora/ASE-FINAL-PROJECT/blob/master/documentation/2%20(0).PNG)
-![](https://github.com/UdayKiranDora/ASE-FINAL-PROJECT/blob/master/documentation/2%20(1).PNG)
+![](https://github.com/UdayKiranDora/ASE-FINAL-PROJECT/blob/master/documentation/2%20(1).png?raw=true)
 ![](https://github.com/UdayKiranDora/ASE-FINAL-PROJECT/blob/master/documentation/2%20(3).PNG)
 ![](https://github.com/UdayKiranDora/ASE-FINAL-PROJECT/blob/master/documentation/2%20(4).PNG)
 ![](https://github.com/UdayKiranDora/ASE-FINAL-PROJECT/blob/master/documentation/2%20(5).PNG)
