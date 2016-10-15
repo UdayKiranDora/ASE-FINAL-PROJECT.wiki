@@ -10,11 +10,52 @@
 
 ## Project Increment 2
 
+The project EduFun is basically an educational website focused on making kids learn the fun way. In this increment, the project is almost half done. With this increment the major changes are 
+1. Addition of Main Menu Page
+2. Inclusion of Quizzes
+3. Various Fields Changed
+4. And finally some design implementations 
 
- 
+In this increment, the basic structure of the website is made clear along with the inclusion of a few web APIs.
 
 ## Description
+The Website Contains mainly these features.
 
+* Quizzes
+* Interactive Media
+* Fun filled Games 
+* Attractive Design
+
+### Quizzes
+
+Quizzes in the website are not common quizzes that just contain questions. The quizzes in EduFun contain descriptions which try to explain the concept to the user (Children) first and then quiz them. There are mainly three fields in Quizzes
+
+* Math
+* Chemistry
+* Physics 
+
+The quizzes are timed and the user needs to finish the quiz before the time runs out in order to get a score for the attempted quiz.
+
+### Interactive Media & Games
+
+This phase of the website is still in development and has not been completely developed yet. These features once completed will attract the kids much more towards learning the concepts quickly and effectively. The features partially developed are a few balls in shape of a smile emoticon which disperse when a mouse hovers over them and a satellite live feed of earth from the high definition live broadcast from the international space station. Another aspect is the game constellation which used join the dots concept to combine math as well as astronomy to teach kids the constellation names.
+
+### The attractive design and use of animations in the menu and lively backgrounds help in attracting kids to the website.
+
+## APIs Used
+
+Coming to the technical point of the website, the main APIs used are 
+
+* ISS mapping API
+* Google Maps API
+* Facebook OAuth API
+* Youtube API
+
+## Plugins used are 
+
+* Adobe Flash Creative Cloud
+Adobe Flash was used to design a simple constellation game that encourages math and astronomy both at once.
+ 
 
 
 ## Project Flow Screenshots
