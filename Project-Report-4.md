@@ -38,10 +38,10 @@ Adobe Flash was used to design a simple constellation game that encourages math 
 
 ## Child Login Page
 ![](https://github.com/UdayKiranDora/ASE-FINAL-PROJECT/blob/master/documentation/Screenshot%20(114).png)
-![](https://github.com/UdayKiranDora/ASE-FINAL-PROJECT/blob/master/documentation/Screenshot%20(115).png)
+![](https://github.com/UdayKiranDora/ASE-FINAL-PROJECT/blob/master/documentation/Screenshot%20(117).png)
 
 Registration Page
-![](https://github.com/UdayKiranDora/ASE-FINAL-PROJECT/blob/master/documentation/Screenshot%20(114).png)
+![](https://github.com/UdayKiranDora/ASE-FINAL-PROJECT/blob/master/documentation/Screenshot%20(121).png)
 ## The Main Menu with interactive tabs
 ![](https://github.com/UdayKiranDora/ASE-FINAL-PROJECT/blob/master/documentation/Screenshot%20(170).png?raw=true)
 ![](https://github.com/UdayKiranDora/ASE-FINAL-PROJECT/blob/master/documentation/Screenshot%20(172).png?raw=true)
@@ -69,9 +69,14 @@ Registration Page
 ## ISS Mapping Page With Live Feed through Youtube API
 ![](https://github.com/UdayKiranDora/ASE-FINAL-PROJECT/blob/master/documentation/Screenshot%20(194).png?raw=true)
 ##Ball Simulator
+![](https://github.com/UdayKiranDora/ASE-FINAL-PROJECT/blob/master/documentation/screenshot(195).PNG)
 ##Text to speech
-
+![](https://github.com/UdayKiranDora/ASE-FINAL-PROJECT/blob/master/documentation/screenshot(198).PNG)
 ## UserStories
+![](https://github.com/UdayKiranDora/ASE-FINAL-PROJECT/blob/master/documentation/screen1%20(1).png)
+![](https://github.com/UdayKiranDora/ASE-FINAL-PROJECT/blob/master/documentation/screen1%20(2).png)
+![](https://github.com/UdayKiranDora/ASE-FINAL-PROJECT/blob/master/documentation/screen1%20(3).png)
+![](https://github.com/UdayKiranDora/ASE-FINAL-PROJECT/blob/master/documentation/screen1%20(4).png)
 ![](https://github.com/UdayKiranDora/ASE-FINAL-PROJECT/blob/master/documentation/2%20(0).PNG)
 ![](https://github.com/UdayKiranDora/ASE-FINAL-PROJECT/blob/master/documentation/2%20(1).png?raw=true)
 ![](https://github.com/UdayKiranDora/ASE-FINAL-PROJECT/blob/master/documentation/2%20(3).png?raw=true)
@@ -88,5 +93,10 @@ Registration Page
 ![](https://github.com/UdayKiranDora/ASE-FINAL-PROJECT/blob/master/documentation/2%20(22).png?raw=true)
 ![](https://github.com/UdayKiranDora/ASE-FINAL-PROJECT/blob/master/documentation/2%20(24).png?raw=true)
 ![](https://github.com/UdayKiranDora/ASE-FINAL-PROJECT/blob/master/documentation/2%20(24).png?raw=true)
-![](https://github.com/UdayKiranDora/ASE-FINAL-PROJECT/blob/master/documentation/2%20(26).PNG)
+![](https://github.com/UdayKiranDora/ASE-FINAL-PROJECT/blob/master/documentation/screenshot(195).PNG)
+![](https://github.com/UdayKiranDora/ASE-FINAL-PROJECT/blob/master/documentation/screenshot(196).PNG)
+![](https://github.com/UdayKiranDora/ASE-FINAL-PROJECT/blob/master/documentation/screenshot(197).PNG)
+![](https://github.com/UdayKiranDora/ASE-FINAL-PROJECT/blob/master/documentation/screenshot(198).PNG)
+
+
 
